@@ -1,0 +1,6 @@
+{
+  "name": "Deep Water · 400",
+  "description": "An interactive mosaic artwork of aerial swimmer photographs with live camera motion swapping and automatic 0.2s-per-photo sequence video generation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
